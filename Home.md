@@ -1,4 +1,3 @@
-# siyuan patch
 
 ## 如何下载 桌面端(Windows / Mac / Linux) 和 Android 应用
 
