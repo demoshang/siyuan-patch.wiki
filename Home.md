@@ -3,7 +3,8 @@
 
 1. 进入 [Release页面 https://github.com/demoshang/siyuan-patch/releases](https://github.com/demoshang/siyuan-patch/releases)
 
-2. 选择对应平台下载
+2. 选择对应平台下载  
+
 ![image](https://github.com/demoshang/siyuan-patch/assets/26966709/d81f9e8f-027c-4ae6-ba67-51bca5b62bd5)
 
 ## Docker 镜像
@@ -14,14 +15,13 @@
 
 **没有**,  因为需要花钱,  不花钱的只能使用7天, 所以就不提供了
 
-如果手机支持 [巨魔TrollStore](https://github.com/opa334/TrollStore), 可以安装 `ipa` 文件
+如果手机支持 [巨魔TrollStore](https://github.com/opa334/TrollStore), 可以在 [Release](https://github.com/demoshang/siyuan-patch/releases) 下载 `ipa` 文件安装
 
 ## 没有最新版吗?
 
 追求最新请按照 `如何自己构建` 教程 自行构建  
 默认每周二和每周五20点尝试获取最新版本构建
 
-## 如何自己构建
 
 ## 如何自己构建
 
@@ -49,7 +49,8 @@
     - `DOCKER_HUB_USER` 你的Docker账户名
     - `DOCKER_HUB_PWD` 刚才保存的token
 
-5. 按如下操作点击, 等待10分钟左右进入 Release 页面查看
+5. 按如下操作点击, 等待10分钟左右进入 Release 页面查看  
+
 ![image](https://github.com/demoshang/siyuan-patch/assets/26966709/d139ff11-b4a8-46ff-a532-394fddf27c54)
 
 
