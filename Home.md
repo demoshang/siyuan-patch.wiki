@@ -3,7 +3,7 @@
 
 1. 进入 [Release页面 https://github.com/demoshang/siyuan-patch/releases](https://github.com/demoshang/siyuan-patch/releases)
 
-2. 选择对应平台下载 (需要登录 github 账户)
+2. 选择对应平台下载
 ![image](https://github.com/demoshang/siyuan-patch/assets/26966709/d81f9e8f-027c-4ae6-ba67-51bca5b62bd5)
 
 ## Docker 镜像
