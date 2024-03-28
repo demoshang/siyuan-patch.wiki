@@ -1,5 +1,5 @@
 
-出现 `“SiYuan.app”已损坏，无法打开。`  
+Mac 出现 `“SiYuan.app”已损坏，无法打开。`  
   
 
 ![image](https://github.com/demoshang/siyuan-patch/assets/26966709/b876218f-8184-4b2b-877f-a7a3fa92f2d3)
