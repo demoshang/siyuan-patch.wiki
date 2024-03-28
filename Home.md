@@ -1,3 +1,4 @@
+# siyuan patch 思源笔记本地VIP
 
 ## 如何下载 桌面端(Windows / Mac / Linux) 和 Android 应用
 
@@ -13,15 +14,14 @@
 
 ## 没有 ios 应用吗?
 
-**没有**,  因为需要花钱,  不花钱的只能使用7天, 所以就不提供了
+**没有**,  因为需要花钱, 不花钱的只能使用7天, 所以就不提供了
 
-如果手机支持 [巨魔TrollStore](https://github.com/opa334/TrollStore), 可以在 [Release](https://github.com/demoshang/siyuan-patch/releases) 下载 `ipa` 文件安装
+如果手机支持 [巨魔TrollStore](https://github.com/opa334/TrollStore), 可以在 [Release](https://github.com/demoshang/siyuan-patch/releases) 下载 `ipa` 文件(未签名)安装
 
 ## 没有最新版吗?
 
 追求最新请按照 `如何自己构建` 教程 自行构建  
 默认每周二和每周五20点尝试获取最新版本构建
-
 
 ## 如何自己构建
 
@@ -31,7 +31,7 @@
     - 按照文章[生成上传密钥和密钥库](https://developer.android.com/studio/publish/app-signing?hl=zh-cn#generate-key)
       > 注意秘钥(Key)的 `Alias` 设置成 `debug`  
 
-      ![](https://user-images.githubusercontent.com/26966709/275674510-3fe33b8f-5aa0-4eb0-bbb6-bfdd22c1fab2.png)  
+      ![generate-key](https://user-images.githubusercontent.com/26966709/275674510-3fe33b8f-5aa0-4eb0-bbb6-bfdd22c1fab2.png)  
 
     - 秘钥转成base64编码
 
@@ -50,8 +50,10 @@
     - `DOCKER_HUB_PWD` 刚才保存的token
 
 5. 按如下操作点击, 等待10分钟左右进入 Release 页面查看  
+    ![release-cron](https://github.com/demoshang/siyuan-patch/assets/26966709/d139ff11-b4a8-46ff-a532-394fddf27c54)
 
-![image](https://github.com/demoshang/siyuan-patch/assets/26966709/d139ff11-b4a8-46ff-a532-394fddf27c54)
+## Mac 出现 `“SiYuan.app”已损坏，无法打开。`  
 
+![image](https://github.com/demoshang/siyuan-patch/assets/26966709/b876218f-8184-4b2b-877f-a7a3fa92f2d3)
 
-   
+下载[修复『已损坏，无法打开』.zip](https://github.com/demoshang/siyuan-patch/files/14783846/default.zip), 解压后双击运行, 然后重新打开 `SiYuan.app` 即可
